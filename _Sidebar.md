@@ -7,7 +7,7 @@ MORNING
 
 AFTERNOON
 ---
-1. [Initial Docker Setup](Initial-Docker-Setup) (if you didn't attend the morning session)
+1. [Initial Docker Setup](Initial-Docker-Setup)
 1. [Run Test Suite](Run-Test-Suite)
 1. [Team Development](Team-Development)
 
