@@ -13,6 +13,7 @@ The goal of these workshsops is to introduce new developers to some of the skill
   * Q & A
 
 ## Afternoon - *TUESDAY 2pm-5pm
+  * [Initial Docker Setup](Initial-Docker-Setup) (if you didn't attend the morning session)
   * [Run the Test Suite](Run-Test-Suite)
   * [Add a small feature](https://github.com/RepoCamp/wustl2019/wiki/Team-Development#team-development-backlog)
   * Q & A 
