@@ -39,7 +39,7 @@ Look at the file in `lib/tasks/ci.rake`. What is it doing? What does CI mean?
 *We'll use this strategy when using Docker and already took care of it in the lesson setup. This is useful if you want to run single tests.  It's also a good pattern if you want to run tests often and don't want the overhead of starting Solr and Fedora each time*
 
 ### Option Two: start servers as needed
-*This is useful with continuous integration (CI) services like [TravisCI](https://travis-ci.org)*
+*This is useful with continuous integration (CI) services like [TravisCI](https://travis-ci.org)*.
 We won't be doing this one in class. We are instead relying on docker to keep test instances of solr and fedora running for us.
 
 ### Run Some Tests
