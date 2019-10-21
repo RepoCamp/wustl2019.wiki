@@ -3,7 +3,7 @@ The goal of these workshsops is to introduce new developers to some of the skill
 
 ## ADMINISTRIVIA
   * MORNING: Dive into Hyrax: Olin Library Instruction Room 1 ([Levewl A](https://library.wustl.edu/units/olinlibrary/levela/))
-  * AFTERNOON: Test Drive Development with Hyrax Olin Library Data Services Research Studio ([Level A](https://library.wustl.edu/units/olinlibrary/levela/))
+  * AFTERNOON: TDD with Hyrax: Olin Library Data Services Research Studio ([Level A](https://library.wustl.edu/units/olinlibrary/levela/))
   * WIFI SSID: See [main conference website](https://wiki.duraspace.org/display/samvera/Samvera+Connect+2019%3A++Location)
   * We are committed to providing a welcoming, safe, and respectful environment for everyone, please review our [Code of Conduct](https://wiki.duraspace.org/display/samvera/Code+of+Conduct)
 
