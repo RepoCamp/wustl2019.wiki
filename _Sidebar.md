@@ -1,20 +1,16 @@
 [HOME](Home)
 ====
-LESSONS
+MORNING
 ----
 1. [Hyrax Stack Walkthrough](Hyrax-Stack-Walkthrough)
-1. [RailsBridge Intro To Rails](http://docs.railsbridgenyc.org/intro-to-rails/intro-to-rails/)
+
+AFTERNOON
+---
 1. [Run Test Suite](Run-Test-Suite)
-1. [New Metadata Field](Add-a-metadata-field,-with-feature-and-unit-tests)
-1. [Add Field to Views & Index](Add-Metadata-to-Views,-Presenter,-and-Solr)
-1. [Search & Browse a Field](Add-Metadata-to-search-results-and-facets)
-1. [Collaborative Development](Collaborative-Development)
 1. [Team Development](Team-Development)
 
 REFERENCE
 ----
-1. [Preparation & Logistics ](Preparation-and-Logistics)
-1. [Common Tasks](Common-\(Docker\)-Tasks)
-1. [Daily Standup](Daily-Standup)
+1. [Common Docker Tasks](Common-\(Docker\)-Tasks)
 1. [Building from Scratch](Building-from-Scratch)
 1. [Additional Resources](Additional-Resources)
