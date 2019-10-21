@@ -6,33 +6,6 @@
   * is stored in **Fedora**
   * is indexed in **Solr**
 
-## Lesson Setup
-0. If you haven't yet, install [docker](https://docs.docker.com/install/).
-
-1. Clone the ucla2019 github repo and cd to that location: 
-   * `git clone https://github.com/RepoCamp/ucla2019.git`
-   * `cd ucla2019`
-
-2. To start:
-
-    ```sh
-      docker-compose run web rails db:setup
-      docker-compose up
-    ```
-
-3. Rails will be running on port 3000. Open a web browser and go to `http://localhost:3000` and you should see a copy of the Hyrax application we'll be using for camp this week.
-4. Go to the place on your local system where you cloned the ucla2019 code repository and check out the `walkthrough` branch: `git checkout walkthrough`
-  * Give yourself a bash shell on the docker instance: `docker-compose run web bash`
-  * The following commands are to be run on that bash shell:
-      * Update dependencies:  
-        `bundle install`
-      * Run migrations:  
-        `rails db:migrate`
-
-5. Create the default Admin Set (an administrative collection -- every work instance deposited must belong to one and only one Admin Set):  
-      `rails hyrax:default_collection_types:create`  
-      `rails hyrax:default_admin_set:create`
-
 ## Steps
 
 1. Inspect an empty repository
