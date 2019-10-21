@@ -7,12 +7,12 @@
 
 If your continuing immediately from a previous exercise and the application is already running at http://localhost:3000, you're good to go; otherwise, restart the services that run your application:
 
-![Docker Note](https://github.com/RepoCamp/ucla2019/blob/master/app/assets/images/docker_icon_tiny.png?raw=true) Open two separate terminal windows or tabs: in the first, start Fedora, Solr, and your Rails server.  In the second, open a Bash prompt to your rails server.  See [[Common (Docker) Tasks]] for detailed instructions.  When you're using Docker, all the commands below should be entered at the `root@...#` prompt in the Bash window instead of your local `$` prompt.  For the exercises, you should always have two terminal session running:  one where your development and test servers are running; another has your main Bash window where you will run the lesson commands from the `#` prompt.
+![Docker Note](https://github.com/RepoCamp/wustl2019/blob/master/app/assets/images/docker_icon_tiny.png?raw=true) Open two separate terminal windows or tabs: in the first, start Fedora, Solr, and your Rails server.  In the second, open a Bash prompt to your rails server.  See [[Common (Docker) Tasks]] for detailed instructions.  When you're using Docker, all the commands below should be entered at the `root@...#` prompt in the Bash window instead of your local `$` prompt.  For the exercises, you should always have two terminal session running:  one where your development and test servers are running; another has your main Bash window where you will run the lesson commands from the `#` prompt.
 
 ### Check out the working branch
 
 `git checkout ci_setup`
-If you're interested in the changes made to set up for this lesson from the state of the repository at the end of the "Hyrax Stack Walkthrough" lesson, see [this commit](https://github.com/RepoCamp/ucla2019/commit/fbd3d44276ac73d2fbb3d63e323c2e4af94e29ec).
+If you're interested in the changes made to set up for this lesson from the state of the repository at the end of the "Hyrax Stack Walkthrough" lesson, see [this commit](https://github.com/RepoCamp/wustl2019/commit/6b1492c3facbd319c648b07b27ec3d966bae4547).
 
 > NOTE: If you make experimental changes and want to get back to the minimal code state necessary to run this lesson, you reset your git working tree by running:  
 >`git reset --hard origin/ci_setup`
@@ -35,8 +35,8 @@ Look at the file in `lib/tasks/ci.rake`. What is it doing? What does CI mean?
 ## Run the test suite
 
 ### Option One: keep test servers running in the background
-![Docker Note](https://github.com/RepoCamp/ucla2019/blob/master/app/assets/images/docker_icon_tiny.png?raw=true) 
-*We'll use this strategy when using Docker and already took care of it in the lesson setup. This is useful if you want to run single tests, or run tests often and don't want the overhead of starting Solr and Fedora each time*
+![Docker Note](https://github.com/RepoCamp/wustl2019/blob/master/app/assets/images/docker_icon_tiny.png?raw=true) 
+*We'll use this strategy when using Docker and already took care of it in the lesson setup. This is useful if you want to run single tests.  It's also a good pattern if you want to run tests often and don't want the overhead of starting Solr and Fedora each time*
 
 ### Option Two: start servers as needed
 *This is useful with continuous integration (CI) services like [TravisCI](https://travis-ci.org)*
