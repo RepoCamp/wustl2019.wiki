@@ -4,7 +4,7 @@ MORNING
 ----
 1. [Initial Docker Setup](Initial-Docker-Setup)
 1. [Hyrax Walkthrough](Hyrax-Walkthrough)
-1. [Actor Stack & Workflows](Actor-Stack-and-Workflow)
+1. [Actor Stack & Workflows](Actor-Stack-and-Workflows)
 
 AFTERNOON
 ---
