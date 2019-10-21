@@ -5,7 +5,7 @@
 
 ## Lesson Setup
 
-If your continuing immediately from a previous exercise and the application is already running at http://localhost:3000, you're good to go; otherwise, restart the services that run your application:
+If you aer continuing immediately from a previous exercise and the application is already running at http://localhost:3000, you're good to go; otherwise, restart the services that run your application:
 
 ![Docker Note](https://github.com/RepoCamp/wustl2019/blob/master/app/assets/images/docker_icon_tiny.png?raw=true) Open two separate terminal windows or tabs: in the first, start Fedora, Solr, and your Rails server.  In the second, open a Bash prompt to your rails server.  See [[Common (Docker) Tasks]] for detailed instructions.  When you're using Docker, all the commands below should be entered at the `root@...#` prompt in the Bash window instead of your local `$` prompt.  For the exercises, you should always have two terminal session running:  one where your development and test servers are running; another has your main Bash window where you will run the lesson commands from the `#` prompt.
 
@@ -52,8 +52,7 @@ We won't be doing this one in class. We are instead relying on docker to keep te
 
 ## For discussion
 
+* What is an example
 * Compare the structure of our `/spec` directory to our `/app` directory
-* What is a rake task? What kinds of jobs make good tasks?
-* What are the advantages of having the CI task launch Solr and Fedora test instances vs. leaving them running?
 * What does "pending" mean in the context of our test suite?
 * What does that `Randomized with seed` line mean? What are we randomizing and why?
