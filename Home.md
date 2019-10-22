@@ -8,12 +8,18 @@ The goal of these workshsops is to introduce new developers to some of the skill
   * We are committed to providing a welcoming, safe, and respectful environment for everyone, please review our [Code of Conduct](https://wiki.duraspace.org/display/samvera/Code+of+Conduct)
 
 ## Morning - *TUESDAY 9am-noon*
-  * [Initial Docker Setup](Initial-Docker-Setup)
-  * [Hyrax Stack Walkthrough](Hyrax-Stack-Walkthrough)
-  * Q & A
+   1. [Initial Docker Setup](Initial-Docker-Setup)
+   1. [Hyrax Walkthrough](Hyrax-Walkthrough)
+   1. [Actor Stack & Workflows](Actor-Stack-and-Workflows)
+   1. Q & A
 
-## Afternoon - *TUESDAY 2pm-5pm
-  * [Initial Docker Setup](Initial-Docker-Setup) (if you didn't attend the morning session)
-  * [Run the Test Suite](Run-Test-Suite)
-  * [Add a small feature](https://github.com/RepoCamp/wustl2019/wiki/Team-Development#team-development-backlog)
-  * Q & A 
+## Afternoon - *TUESDAY 2pm-5pm*
+   1. [Initial Docker Setup](Initial-Docker-Setup)
+   1. [Run Test Suite](Run-Test-Suite)
+   1. [Working with system specs](Working-with-system-specs)
+   1. Q & A
+
+   OPTIONAL
+   1. [New Metadata Field](Add-a-metadata-field,-with-feature-and-unit-tests)
+   1. [Add Field to Views & Index](Add-Metadata-to-Views,-Presenter,-and-Solr)
+   1. [Search & Browse a Field](Add-Metadata-to-search-results-and-facets) 
