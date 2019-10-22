@@ -52,7 +52,7 @@ We won't be doing this one in class. We are instead relying on docker to keep te
 
 ## For discussion
 
-* What is an example
+* What is an RSpec "example"
 * Compare the structure of our `/spec` directory to our `/app` directory
 * What does "pending" mean in the context of our test suite?
 * What does that `Randomized with seed` line mean? What are we randomizing and why?
