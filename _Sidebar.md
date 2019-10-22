@@ -10,6 +10,7 @@ AFTERNOON
 ---
 1. [Initial Docker Setup](Initial-Docker-Setup)
 1. [Run Test Suite](Run-Test-Suite)
+1. [Working with system specs](Working-with-system-specs)
 
 OPTIONAL
 1. [New Metadata Field](Add-a-metadata-field,-with-feature-and-unit-tests)
