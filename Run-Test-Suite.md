@@ -52,6 +52,8 @@ We won't be doing this one in class. We are instead relying on docker to keep te
 
 ## For discussion
 
+* What does TDD stand for?
+* What are some of the reasons for using TDD?
 * What is an RSpec "example"
 * Compare the structure of our `/spec` directory to our `/app` directory
 * What does "pending" mean in the context of our test suite?
