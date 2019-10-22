@@ -26,6 +26,9 @@ https://github.com/samvera/hyrax/blob/master/app/services/hyrax/curation_concern
       admin:
         - mark@curationexperts.com
     ```
+1. `docker-compose run web rails hyrax:workflow:load`  
+1. `docker-compose stop web`
+1. `docker-compose start web`
 1. Re-login with your administrator user
 1. Change the workflow for your default admin set
    * localhost:3000/admin/admin_sets/admin_set%2Fdefault/edit#workflow
