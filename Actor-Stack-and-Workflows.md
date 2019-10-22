@@ -15,6 +15,8 @@
 1. What kinds of things seem to be happening here: https://github.com/samvera/hyrax/blob/master/app/services/hyrax/default_middleware_stack.rb
 1. Compare this version:  
 https://github.com/UCLALibrary/californica/blob/master/app/services/californica/ingest_middleware_stack.rb
+1. To create a custom actor, begin by reading the comments here:
+https://github.com/samvera/hyrax/blob/master/app/services/hyrax/curation_concern.rb
 
 ### Workflows
 1. Create a second user
