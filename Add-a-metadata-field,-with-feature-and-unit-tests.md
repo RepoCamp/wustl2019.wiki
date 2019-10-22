@@ -37,7 +37,7 @@ If your continuing immediately from a previous exercise and the application is a
 
 ### Analyze a feature spec for adding a Work
 
-1. The Hyrax work generator creates a default feature test for each work type you create.  As part of the setup for this tutorial, we already ran the generator to create an Image work type (see [[Building from Scratch#Steps]] step 9).  This feature test can be found in [`spec/features/create_image_spec.rb`](/RepoCamp/ucla2019/blob/ci_setup/spec/features/create_image_spec.rb). We've copied the most relevant part below:  
+1. The Hyrax work generator creates a default feature test for each work type you create.  As part of the setup for this tutorial, we already ran the generator to create an Image work type (see [[Building from Scratch#Steps]] step 9).  This feature test can be found in [`spec/features/create_image_spec.rb`](/RepoCamp/wustl2019/blob/ci_setup/spec/features/create_image_spec.rb). We've copied the most relevant part below:  
 
     ```rails
     scenario do
@@ -203,11 +203,7 @@ Add an additional metadata field to the form. Be sure to include feature and uni
   * How are the model test and the form test different? How are they the same?
   * What is Capybara?
 
-  * This lesson represents a realistic use case. Let's look at [a related ticket in our issue tracker](https://github.com/samvera/hyrax/issues/3889).
-  * What makes a good ticket?
-  * How do metadata decisions get made?
-  * How do you track them? See, *e.g.*, this [spreadsheet from the Metadata Interest Working Group](https://docs.google.com/spreadsheets/d/13Y8iEqT2daThb6qqeKSsmZFKbPeDHhWGxXzfJWUAFSQ/edit#gid=854977831)
 
 ### Sample Code
 
-To see the changes made during this lesson, go to [../compare/ci_setup...add_new_metadata_field_1](https://github.com/RepoCamp/ucla2019/commit/05c10b3665d1549dbc54e855dca0c785f956b96a)
+To see the changes made during this lesson, go to [../compare/ci_setup...add_new_metadata_field_1](https://github.com/RepoCamp/wustl2019/commit/05c10b3665d1549dbc54e855dca0c785f956b96a)
