@@ -43,4 +43,5 @@ https://github.com/UCLALibrary/californica/blob/master/app/services/californica/
 ### DISCUSSION
 * What other options do you have beside approving a work in the workflow provided by default
 * What does the default workflow look like - see [./config/workflows/mediated_deposit_workflow.json](https://github.com/RepoCamp/wustl2019/blob/master/config/workflows/mediated_deposit_workflow.json) - how does this look different than the [default workflow](https://github.com/RepoCamp/wustl2019/blob/master/config/workflows/default_workflow.json)
+* What happens if you remove the `InitializeWorkflowActor` actor from the middleware stack?
 
